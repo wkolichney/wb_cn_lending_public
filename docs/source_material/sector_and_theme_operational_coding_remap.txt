@@ -1,0 +1,1393 @@
+ 
+1 
+ 
+Sector and Theme Operational Coding Remap 
+Notes 
+Version 
+22-Feb-17 
+Disclaimer 
+The pre-July 2016 data was retrofitted to the new sector and theme code taxonomy and therefore may differ 
+from the previous historical data in some ways. In addition, the re-mapped historical data should be used 
+judiciously, as several of the new sector and theme categories did not previously exist, thus rendering a fully 
+accurate mapping impossible. Where the new taxonomy has more granularity than the prior taxonomy, “rules of 
+thumb” were applied to distribute the old data among the new categories (e.g. distributing commitments evenly 
+across sub-themes).  
+ 
+
+ 
+2 
+ 
+Sector Code Remap 
+ 
+ 
+
+ 
+3 
+ 
+ 
+
+ 
+4 
+ 
+New World Bank Sector Codes 
+ 
+ 
+Sector 
+Code 
+(Level 1) 
+ 
+ 
+Sector Name (Level 1) 
+ 
+Sector 
+Code 
+(Level 2) 
+ 
+ 
+Sector Name (Level 2) 
+ 
+ 
+ 
+ 
+ 
+ 
+AX 
+ 
+ 
+ 
+ 
+ 
+ 
+AGRICULTURE, FISHING 
+AND FORESTRY 
+AB 
+Agricultural Extension, Research, and Other Support 
+Activities 
+AF 
+Fisheries 
+AH 
+Crops 
+AI 
+Irrigation and Drainage 
+AK 
+Public Administration – Agriculture, Fishing & Forestry 
+AL 
+Livestock 
+AT 
+Forestry 
+AZ 
+Other Agriculture, Fishing and Forestry 
+ 
+ 
+ 
+ 
+ 
+ 
+EX 
+ 
+ 
+ 
+ 
+ 
+ 
+EDUCATION 
+EC 
+Early Childhood Education 
+EF 
+Public Administration – Education 
+EL 
+Adult, Basic and Continuing Education 
+EP 
+Primary Education 
+ES 
+Secondary Education 
+ET 
+Tertiary Education 
+EW 
+Workforce Development/Skills 
+EZ 
+Other Education 
+ 
+ 
+ 
+ 
+LX 
+ 
+ 
+ 
+ 
+ 
+ 
+ENERGY AND 
+EXTRACTIVES 
+ 
+LB 
+Renewable Energy Biomass 
+LC 
+Oil and Gas 
+LH 
+Renewable Energy Hydro 
+LI 
+Renewable Energy Generation - Geothermal 
+
+ 
+5 
+ 
+ 
+ 
+ 
+ 
+ 
+LX 
+ 
+ 
+ 
+ 
+ 
+ENERGY AND 
+EXTRACTIVES 
+(cont.) 
+LM 
+Mining 
+LN 
+Non-Renewable Energy Generation 
+LP 
+Public Administration – Energy and Extractives 
+LT 
+Energy Transmission and Distribution 
+LU 
+Renewable Energy Solar 
+LW 
+Renewable Energy Wind 
+LZ 
+Other Energy and Extractives 
+ 
+ 
+ 
+ 
+FX 
+ 
+ 
+ 
+ 
+FINANCIAL SECTOR 
+FA 
+Banking Institutions 
+FD 
+Insurance and Pension 
+FK 
+Capital Markets 
+FL 
+Other Non-bank Financial Institutions 
+FP 
+Public Administration – Financial Sector 
+ 
+ 
+HX 
+ 
+ 
+HEALTH 
+HF 
+Public Administration - Health 
+HG 
+Health 
+HQ 
+Health Facilities and Construction 
+ 
+SX 
+ 
+SOCIAL SUPPORT 
+SA 
+Social Support 
+SG 
+Public Administration – Social Protection 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+YX 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+INDUSTRY, TRADE AND 
+SERVICES 
+YA 
+Agricultural markets, commercialization and agri-
+business 
+YF 
+Public Administration - Industry, Trade and Services 
+YH 
+Housing Construction 
+YM 
+Manufacturing 
+YS 
+Services 
+YT 
+Tourism 
+YY 
+Trade 
+YZ 
+Other Industry, Trade and Services 
+
+ 
+6 
+ 
+ 
+ 
+ 
+ 
+CX 
+ 
+ 
+ 
+INFORMATION AND 
+COMMUNICATIONS 
+TECHNOLOGIES 
+CF 
+Public Administration - Information and Communications 
+Technologies 
+CI 
+ICT Infrastructure 
+CS 
+ICT Services 
+CZ 
+Other Information and Communications Technologies 
+ 
+ 
+ 
+BX 
+ 
+ 
+ 
+PUBLIC ADMINISTRATION 
+BC 
+Central Government (Central Agencies) 
+BG 
+Law and Justice 
+BH 
+Sub National Government 
+BZ 
+Other Public Administration 
+ 
+ 
+ 
+ 
+ 
+TX 
+ 
+ 
+ 
+ 
+ 
+TRANSPORTATION 
+TC 
+Urban Transport 
+TF 
+Public Administration - Transportation 
+TI 
+Rural and Inter-Urban Roads 
+TP 
+Ports/Waterways 
+TV 
+Aviation 
+TW 
+Railways 
+TZ 
+Other Transportation 
+ 
+ 
+ 
+ 
+WX 
+ 
+ 
+ 
+ 
+WATER, SANITATION AND 
+WASTE MANAGEMENT 
+WA 
+Sanitation 
+WB 
+Waste Management 
+WC 
+Water Supply 
+WF 
+Public Administration - Water, Sanitation and Waste 
+Management 
+WZ 
+Other Water Supply, Sanitation and Waste Management 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+7 
+ 
+Old World Bank Sector Codes 
+ 
+ 
+Old Sector Code 
+ 
+Old Sector Name 
+AB 
+Agricultural Extension and Research 
+AH 
+Crops 
+AI 
+Irrigation and Drainage 
+AJ 
+Animal Production and Fishing 
+AT 
+Forestry 
+AZ 
+General Agriculture 
+BC 
+Central Government Administration 
+BE 
+Compulsory Pension and Unemployment Insurance 
+BG 
+Law and Justice 
+BH 
+Sub-National Government Administration 
+BK 
+Compulsory Health Finance 
+BL 
+Public Administration - Agriculture, Fishing and Forestry 
+BM 
+Public Administration - Information and Communications 
+BN 
+Public Administration - Education 
+BO 
+Public Administration - Financial Sector 
+BQ 
+Public Administration - Health 
+BS 
+Public Administration - Other Social Services 
+BT 
+Public Administration - Industry and Trade 
+BU 
+Public Administration - Energy and Mining 
+BV 
+Public Administration - Transportation 
+BW 
+Public Administration - Water, Sanitation and Flood Protection 
+BZ 
+General Public Administration 
+CA 
+Information Technology 
+CT 
+Telecommunications 
+CZ 
+General Information and Communications 
+EC 
+Pre-Primary Education 
+EL 
+Adult Literacy/Non-Formal Education 
+EP 
+Primary Education 
+ES 
+Secondary Education 
+
+ 
+8 
+ 
+ET 
+Tertiary Education 
+EV 
+Vocational Training 
+EZ 
+General Education 
+FA 
+Banking 
+FB 
+Non-Compulsory Health Finance 
+FC 
+Housing Finance 
+FD 
+Non-Compulsory Pensions and Insurance 
+FG 
+Payments, Settlements and Remittance Systems 
+FH 
+SME Finance 
+FI 
+Microfinance 
+FK 
+Capital Markets 
+FL 
+Other Non-Bank Financial Intermediaries 
+FR 
+Credit Reporting and Secured Transactions 
+FZ 
+General Finance 
+JA 
+Health 
+JB 
+Other Social Services 
+LA 
+Energy Efficiency in Heat and Power 
+LC 
+Oil and Gas 
+LG 
+Thermal Power Generation 
+LH 
+Hydropower 
+LM 
+Coal Mining 
+LR 
+Other Renewable Energy 
+LS 
+Other Mining and Extractive Industries 
+LT 
+Transmission and Distribution of Electricity 
+LZ 
+General Energy 
+TC 
+Urban Transport 
+TI 
+Rural and Inter-Urban Roads and Highways 
+TP 
+Ports, Waterways and Shipping 
+TV 
+Aviation 
+TW 
+Railways 
+TZ 
+General Transportation 
+WA 
+Sanitation 
+
+ 
+9 
+ 
+WB 
+Solid Waste Management 
+WC 
+Water Supply 
+WD 
+Flood Protection 
+WT 
+Wastewater Collection and Transportation 
+WV 
+Wastewater Treatment and Disposal 
+WZ 
+General Water, Sanitation and Flood Protection 
+YA 
+Agro-Industry, Marketing and Trade 
+YC 
+Housing Construction. 
+YD 
+Petrochemicals and Fertilizers 
+YW 
+Other Industry 
+YY 
+Other Domestic and International Trade 
+YZ 
+General Industry and Trade 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+10 
+ 
+ 
+Theme Code Remap 
+ 
+
+ 
+11 
+ 
+ 
+
+ 
+12 
+ 
+ New World Bank Theme Codes 
+ 
+Theme 
+Code 
+(Level 1) 
+Theme  
+Name  
+(Level 1) 
+Theme 
+Code 
+(Level 2) 
+Theme  
+Name 
+ (Level 2) 
+Theme 
+Code 
+(Level 3) 
+Theme  
+Name  
+(Level 3) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+10 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ECONOMIC 
+POLICY 
+ 
+ 
+ 
+11 
+ 
+ 
+ 
+Fiscal Policy 
+111 
+Fiscal Sustainability 
+112 
+Public Expenditure Policy 
+113 
+Debt Policy 
+114 
+Tax Policy 
+115 
+Subnational Fiscal Policies 
+ 
+12 
+ 
+Macro-Financial 
+Policies 
+121 
+External Finance 
+122 
+Monetary and Credit Policies 
+123 
+Macroeconomic Resilience 
+ 
+ 
+ 
+ 
+13 
+ 
+ 
+ 
+ 
+Economic Growth 
+and Planning 
+131 
+Inclusive Growth 
+132 
+Structural Transformation and 
+Economic Diversification 
+133 
+Green Growth 
+134 
+Spatial Growth 
+135 
+Migration, Remittances and Diaspora 
+Engagement 
+136 
+Macroeconomic & Structural Policy 
+Modelling 
+ 
+14 
+ 
+Trade 
+141 
+Trade Facilitation 
+142 
+Trade Logistics 
+143 
+Trade Policy 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+20 
+ 
+ 
+ 
+ 
+ 
+ 
+PRIVATE 
+SECTOR 
+DEVELOPMENT 
+ 
+21 
+ 
+Business Enabling 
+Environment 
+211 
+Investment and Business Climate 
+212 
+Regulation and Competition Policy 
+213 
+Innovation and Technology Policy 
+ 
+22 
+ 
+Jobs 
+221 
+Job Creation 
+222 
+Job Quality 
+223 
+Youth Employment 
+23 
+     Public Private Partnerships 
+ 
+24 
+ 
+Enterprise 
+Development 
+241 
+Entrepreneurship 
+242 
+Global Value Chains 
+243 
+MSME Development 
+25 
+     Regional Integration  
+ 
+26 
+ 
+ICT 
+261 
+ICT Solutions 
+262 
+ICT Policies 
+
+ 
+13 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+30 
+ 
+ 
+ 
+ 
+ 
+ 
+FINANCE 
+ 
+ 
+31 
+ 
+ 
+Financial Stability 
+311 
+Financial Sector Oversight and 
+Policy/Banking Regulation & 
+Restructuring 
+312 
+Financial Sector Integrity 
+ 
+ 
+32 
+ 
+Financial 
+Infrastructure and 
+Access 
+321 
+Credit Infrastructure 
+322 
+Payment & Markets Infrastructure 
+323 
+MSME Finance 
+324 
+Financial Inclusion 
+ 
+ 
+33 
+ 
+ 
+Finance for 
+Development 
+331 
+Disaster Risk Finance 
+332 
+Agriculture Finance 
+333 
+Infrastructure Finance 
+334 
+Housing Finance 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+40 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PUBLIC SECTOR 
+MANAGEMENT 
+ 
+41 
+ 
+Public Finance 
+Management 
+411 
+Public Expenditure Management 
+412 
+Domestic Revenue Administration 
+413 
+Debt Management 
+ 
+ 
+42 
+ 
+ 
+Rule of Law 
+421 
+Judicial and Other Dispute Resolution 
+Mechanisms 
+422 
+Legal Institutions for a Market 
+Economy 
+423 
+Personal and Property Rights 
+ 
+ 
+ 
+ 
+ 
+43 
+ 
+ 
+ 
+ 
+ 
+Public Administration 
+431 
+Administrative and Civil Service Reform 
+432 
+Transparency, Accountability and Good 
+Governance 
+433 
+E-Government, incl. E-Services 
+434 
+Civil Registration and Identification 
+435 
+Public Assets and Investment 
+Management 
+436 
+State-owned Enterprise Reform and 
+Privatization 
+437 
+Municipal Institution Building 
+ 
+44 
+ 
+Data Development 
+and Capacity Building 
+441 
+Data Production, Accessibility and Use 
+ 
+442 
+ 
+Institutional Strengthening and 
+Capacity Building 
+ 
+ 
+50 
+ 
+SOCIAL 
+DEVELOPMENT 
+AND 
+PROTECTION 
+ 
+ 
+51 
+ 
+ 
+Social Inclusion 
+511 
+Indigenous People and Ethnic 
+Minorities 
+512 
+Other Excluded Groups 
+513 
+Participation and Civic Engagement 
+
+ 
+14 
+ 
+ 
+ 
+ 
+50 
+ 
+ 
+SOCIAL 
+DEVELOPMENT 
+AND 
+PROTECTION 
+(cont.) 
+ 
+ 
+ 
+52 
+ 
+ 
+Social Protection 
+521 
+Social Safety Nets 
+522 
+Social Insurance and Pensions 
+523 
+Social Protection Delivery Systems 
+524 
+Disability 
+ 
+53 
+ 
+Fragility, Conflict and 
+Violence 
+531 
+Conflict Prevention 
+532 
+Post-Conflict Reconstruction 
+533 
+Forced Displacement 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+60 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HUMAN 
+DEVELOPMENT 
+AND GENDER 
+  
+61 
+  Gender  
+ 
+ 
+62 
+ 
+ 
+Disease Control 
+621 
+HIV/AIDS 
+622 
+Malaria 
+623 
+Tuberculosis 
+624 
+Neglected Tropical Diseases 
+625 
+Non-Communicable Diseases 
+ 
+ 
+63 
+ 
+ 
+Health systems and 
+Policies 
+631 
+Health System Strengthening 
+632 
+Health Service Delivery 
+633 
+Health Finance 
+634 
+Private Sector Delivery in Health 
+635 
+Reproductive and Maternal Health 
+636 
+Adolescent Health 
+637 
+Child Health 
+64 
+  Demographics and Aging 
+ 
+ 
+ 
+ 
+ 
+65 
+ 
+ 
+ 
+ 
+ 
+Education 
+651 
+Access to Education 
+652 
+Education Financing 
+653 
+Science and Technology 
+654 
+Teachers 
+655 
+Student Assessment 
+656 
+Education Governance, School-Based 
+Management 
+657 
+Standards, Curriculum and Textbooks 
+658 
+Education Facilities 
+659 
+Private Sector Delivery of Education 
+ 
+66 
+ 
+Labor Market Policy 
+and Programs 
+661 
+Skills Development 
+662 
+Labor Market Institutions 
+663 
+Active Labor Market Programs 
+67 
+Nutrition and Food 
+Security 
+671 
+Nutrition 
+672 
+Food Security 
+ 
+70 
+ 
+ 
+URBAN AND 
+RURAL 
+DEVELOPMENT 
+ 
+ 
+71 
+ 
+ 
+ 
+Urban Development 
+ 
+ 
+711 
+Urban Infrastructure and Service 
+Delivery 
+712 
+Services and Housing for the Poor 
+713 
+Public Transport 
+
+ 
+15 
+ 
+ 
+ 
+ 
+ 
+70 
+ 
+ 
+ 
+ 
+URBAN AND 
+RURAL 
+DEVELOPMENT 
+(cont.) 
+ 
+71 
+ 
+Urban Development 
+(cont.) 
+714 
+Urban Planning 
+715 
+Municipal Finance 
+716 
+Urban Water and Sanitation 
+ 
+ 
+ 
+ 
+72 
+ 
+ 
+ 
+ 
+Rural Development 
+721 
+Rural Markets 
+722 
+Rural Non-farm Income Generation 
+723 
+Rural Infrastructure and service delivery 
+724 
+Rural Water and Sanitation 
+725 
+Land Administration and Management 
+726 
+Geospatial Services 
+727 
+Land Policy and Tenure 
+73 
+    Cultural Heritage  
+74 
+    Road Safety  
+ 
+75 
+ 
+Disaster Risk 
+Management 
+751 
+Disaster Response and Recovery 
+752 
+Disaster Risk Reduction 
+753 
+Disaster Preparedness 
+754 
+Flood and Drought Risk Management 
+ 
+ 
+ 
+ 
+ 
+ 
+80  
+ 
+ 
+ 
+ 
+ 
+ 
+ENVIRONMENT 
+AND NATURAL 
+RESOURCE 
+MANAGEMENT 
+ 
+81 
+Climate change 
+811 
+Mitigation 
+812 
+Adaptation 
+82 
+Environmental Health 
+and Pollution 
+Management 
+821 
+Air Quality Management 
+822 
+Water Pollution 
+823 
+Soil Pollution 
+ 
+ 
+ 
+83 
+ 
+ 
+ 
+Renewable Natural 
+Resources Asset 
+Management 
+831 
+Forests Policies and Institutions 
+832 
+Fisheries Policies and Institutions 
+833 
+Oceans 
+834 
+Biodiversity 
+835 
+Landscape Management 
+836 
+Coastal Zone Management 
+837 
+Watershed Management 
+84 
+  Environmental Policies and Institutions  
+85 
+Water Resource 
+Management 
+851 
+Water Institutions, Policies and Reform 
+ 
+86 
+ 
+Energy 
+861 
+Energy Efficiency 
+862 
+Energy Policies & Reform 
+863 
+Access to Energy 
+
+ 
+16 
+ 
+Old World Bank Theme Codes 
+ 
+ 
+Old Theme Code 
+ 
+Old Theme Name 
+20 
+Analysis of economic growth 
+21 
+Debt management and fiscal sustainability 
+22 
+Economic statistics, modeling and forecasting 
+23 
+Macroeconomic management 
+24 
+Other economic management 
+25 
+Administrative and civil service reform 
+26 
+Decentralization 
+27 
+Public expenditure, financial management and procurement 
+28 
+Tax policy and administration 
+29 
+Other accountability/anti-corruption 
+30 
+Other public sector governance 
+31 
+Access to law and justice 
+32 
+Judicial and other dispute resolution mechanisms 
+33 
+Law reform 
+34 
+Legal institutions for a market economy 
+35 
+Legal services 
+36 
+Personal and property rights 
+37 
+Other rule of law 
+38 
+Corporate governance 
+39 
+Infrastructure services for private sector development 
+40 
+Regulation and competition policy 
+41 
+Micro, Small and Medium Enterprise support 
+42 
+International financial standards and systems 
+43 
+State-owned enterprise restructuring and privatization 
+45 
+Export development and competitiveness 
+47 
+Regional integration 
+48 
+Technology diffusion 
+49 
+Trade facilitation and market access 
+50 
+Other trade and integration 
+51 
+Improving labor markets 
+52 
+Natural disaster management 
+53 
+Poverty strategy, analysis and monitoring 
+54 
+Social Safety Nets/Social Assistance & Social Care Services 
+55 
+Social Protection and Labor Policy & Systems 
+56 
+Other social protection and risk management 
+57 
+Participation and civic engagement 
+58 
+Conflict prevention and post-conflict reconstruction 
+59 
+Gender 
+60 
+Indigenous peoples 
+62 
+Other social development 
+63 
+Child health 
+64 
+Other communicable diseases 
+65 
+Education for all 
+
+ 
+17 
+ 
+66 
+Education for the knowledge economy 
+67 
+Health system performance 
+68 
+Nutrition and food security 
+69 
+Population and reproductive health 
+70 
+Other human development 
+71 
+Urban services and housing for the poor 
+72 
+Municipal finance 
+73 
+Municipal governance and institution building 
+74 
+Other urban development 
+75 
+Rural markets 
+76 
+Rural non-farm income generation 
+77 
+Rural policies and institutions 
+78 
+Rural services and infrastructure 
+79 
+Other rural development 
+80 
+Biodiversity 
+81 
+Climate change 
+82 
+Environmental policies and institutions 
+83 
+Land administration and management 
+84 
+Pollution management and environmental health 
+85 
+Water resource management 
+86 
+Other environment and natural resources management 
+87 
+Income Support for Old Age, Disability & Survivorship 
+88 
+HIV/AIDS 
+89 
+Injuries and non-communicable diseases 
+90 
+Managing for development results 
+91 
+Global food crisis response 
+92 
+Malaria 
+93 
+Tuberculosis 
+94 
+e-Government 
+95 
+e-Services 
+96 
+Financial Consumer Protection and Financial Literacy 
+97 
+Anti-Money Laundering and Combating the Financing of Terrorism 
+98 
+Other Financial Sector Development 
+99 
+Other Private Sector Development 
+100 
+Social Inclusion 
+101 
+Urban planning and housing policy 
+102 
+City-wide Infrastructure and Service Delivery 
+103 
+Urban Economic Development 
+104 
+Cultural Heritage 
+ 

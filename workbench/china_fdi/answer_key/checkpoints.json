@@ -1,0 +1,126 @@
+{
+  "source": "china_fdi",
+  "made_at": "2026-12-20 08:50",
+  "checkpoints": {
+    "raw_rows": {
+      "value": 16119,
+      "tol": 1e-09,
+      "hint": "read RAW with no filters"
+    },
+    "raw_conf": {
+      "value": 4647,
+      "tol": 1e-09,
+      "hint": "STATUS == 'C'"
+    },
+    "raw_null_value": {
+      "value": 4647,
+      "tol": 1e-09,
+      "hint": "OBS_VALUE.isna(): should equal raw_conf (every hidden cell is empty, nothing else is)"
+    },
+    "valued_rows": {
+      "value": 11472,
+      "tol": 1e-09,
+      "hint": "raw minus null OBS_VALUE = raw_rows - raw_null_value"
+    },
+    "borrower_rows": {
+      "value": 8364,
+      "tol": 1e-09,
+      "hint": "recode KOS->XKX and WBG->PSE FIRST, then keep iso3 in BORROWERS (CHN is already out). Too high = non-borrowers kept (HKG, MAC, rich countries, regions)."
+    },
+    "borrower_hosts": {
+      "value": 178,
+      "tol": 1e-09,
+      "hint": "v['iso3'].nunique()"
+    },
+    "lost_to_recode_if_skipped": {
+      "value": 81,
+      "tol": 1e-09,
+      "hint": "rows that only survive because of the recode: iso3 in XKX/PSE after recoding"
+    },
+    "o_rows": {
+      "value": 3854,
+      "tol": 1e-09,
+      "hint": "DV_TYPE == 'O' within v"
+    },
+    "scc_rows": {
+      "value": 4510,
+      "tol": 1e-09,
+      "hint": "DV_TYPE == 'SCC' within v"
+    },
+    "o_country_years": {
+      "value": 1618,
+      "tol": 1e-09,
+      "hint": "distinct (iso3, TIME_PERIOD) among O rows"
+    },
+    "best_rows_predict": {
+      "value": 6606,
+      "tol": 1e-09,
+      "hint": "predict BEFORE combining: o_rows + (SCC rows whose key has no O row)"
+    },
+    "best_rows": {
+      "value": 6606,
+      "tol": 1e-09,
+      "hint": "one row per (COUNTRY, COUNTERPART_COUNTRY, TIME_PERIOD); O wins where both exist"
+    },
+    "best_from_scc": {
+      "value": 2752,
+      "tol": 1e-09,
+      "hint": "best_rows - o_rows: cells only China's side fills"
+    },
+    "country_years_predict": {
+      "value": 3016,
+      "tol": 1e-09,
+      "hint": "predict BEFORE the groupby: distinct (iso3, TIME_PERIOD) in best. A groupby makes one row per group; nulls don't change that."
+    },
+    "country_years": {
+      "value": 3016,
+      "tol": 1e-09,
+      "hint": "groupby (iso3, TIME_PERIOD), sum(min_count=1). If 4352: you skipped the borrower filter"
+    },
+    "first_year": {
+      "value": 2009,
+      "tol": 1e-09,
+      "hint": "min TIME_PERIOD"
+    },
+    "last_year": {
+      "value": 2025,
+      "tol": 1e-09,
+      "hint": "max TIME_PERIOD"
+    },
+    "nga_2015_musd": {
+      "value": 3535,
+      "tol": 1,
+      "hint": "total for (NGA, 2015) / 1e6, rounded"
+    },
+    "mainland_years": {
+      "value": 2180,
+      "tol": 1e-09,
+      "hint": "country-years in best with a CHN row"
+    },
+    "macao_only_years": {
+      "value": 766,
+      "tol": 1e-09,
+      "hint": "country-years whose only counterpart in best is MAC"
+    },
+    "macao_only_zero": {
+      "value": 765,
+      "tol": 1e-09,
+      "hint": "of those, how many totals are exactly 0"
+    },
+    "combined_after_rule": {
+      "value": 2250,
+      "tol": 1e-09,
+      "hint": "country_years - macao_only_years: non-null CHN+HKG+MAC totals after blanking Macao-only (matches the pipeline's fdi_stock_chn_hkg_mac_usd count)"
+    },
+    "pairs_both_positive": {
+      "value": 840,
+      "tol": 1e-09,
+      "hint": "inner join O and SCC on (COUNTRY, COUNTERPART_COUNTRY, TIME_PERIOD), both > 0"
+    },
+    "ratio_median": {
+      "value": 1.02,
+      "tol": 0.005,
+      "hint": "median of SCC / O on those pairs"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+scenario,projects_in_regression,vs_R_as_is
+R as-is (all fills kept),2477,0
+remove fill: log_lendprojectcost,2477,0
+remove fill: dac_oda_log,2262,-215
+remove fill: log_oil_prod,2114,-363
+remove fill: log_gas_prod,2007,-470
+remove fill: dsa_*,777,-1700
+remove fill: sp_rating_num,343,-2134
+remove ALL bad fills,181,-2296
++ V-Dem instead of polity2,181,-2296
++ WDI oil/gas rents instead of Ross-Mahdavi,312,-2165
++ S&P/DSA carry-forward (approx.),312,-2165
+[path] R as-is + V-Dem,2508,31
+"[path] + WDI rents, no zero-fill",2476,-1
+[path] + DAC ODA no zero-fill,2267,-210

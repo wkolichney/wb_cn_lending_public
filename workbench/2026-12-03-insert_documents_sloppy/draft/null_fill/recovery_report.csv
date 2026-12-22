@@ -1,0 +1,10 @@
+change (cumulative),projects_in_regression,vs_R_today,note
+0. R today (regression5),2477,0,
+1. DSA spelling fix (L443),2477,0,no row change; 388 distress projects re-coded
+2. V-Dem v2x_polyarchy for polity2,2508,31,
+"3. WDI oil/gas rents, no zero-fill",2476,-1,replaces invented zeros
+"4. DAC ODA, no zero-fill",2267,-210,honest nulls cost rows
+"5. DSA + S&P: new data, carry-forward, unrated/not-assessed dummies",2267,-210,rows kept
+6. PID dates from new documents file (plain PID),2320,-157,138 null PID dates filled
+7. + PID/ISDS and Program Information Documents,2717,240,1635 null PID dates filled
+8. ESF risk rating where env category missing,3087,610,"user ranking: H=3, S=3, M=2, L=1"

@@ -1,0 +1,67 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Commercial credit-ratings data: never track, at any path (incl. Excel lock files)
+ratings.xlsx
+~$ratings.xlsx
+
+# Local Claude Code instructions
+.claude/CLAUDE.md
+.claude/settings.local.json
+
+# Regression files (bulky and commercial data, will share in end product)
+project_document_regression*.xlsx
+
+# Bulky raw data (any path)
+V-Dem-CY-Core-v16.csv
+
+# Python / Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+#other 
+**/dataset/import/api/*.xlsx
+.env
+# Local parquet caches (copies of regression exports / API pulls)
+**/_cache/
+
+# Downloaded source data (see CLAUDE.md download table)
+AidDatas_CLG_LMIC_Dataset_v1.0.xlsx
+TRESEGCNM052N.csv
+debt_data_portal_datasets.xls
+
+present/communication
+present/Methodology
+present/Pre2026files
+
+
+
+archive/*
+
+*.pdf
+*.xlsx
+present/Questions for TW, YO.docx
+
+
+# Workbench per-source folders: pipeline dry-run output (dsa_credit's holds commercial
+# ratings) and generated answer keys (rebuild with answer_key/make_key.py)
+workbench/*/pipeline/_out/
+workbench/*/answer_key/answers.json
+
+# Manual downloads (see each workbench/<source>/note.md)
+dataset/import/manual/un_voting/
+dataset/import/manual/ucdp/
+
+# R data and deliverable bundles: hold the commercial ratings columns (s_p, moody, fitch)
+*.rds
+*.zip
+# Script output folders at any depth (dsa_credit's holds commercial ratings)
+**/_out/
+# Office lock files
+~$*
+# Deliverable copies: R code lives in r_code/new/; the team codebook names the ratings' provenance
+workbench/wrap_up/deliver/new/
+workbench/wrap_up/deliver/codebook_r.docx

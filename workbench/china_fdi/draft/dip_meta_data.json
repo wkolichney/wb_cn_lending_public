@@ -1,0 +1,77 @@
+{
+  "dataflows": [
+    {
+      "annotations": [
+        {
+          "id": "@IMF",
+          "title": "H_DIP_COUNTRY",
+          "type": "DATAFLOW_PRESENTATION",
+          "value": "hierarchy=IMF.STA:H_DIP_COUNTRY(1.2.0);default_values=DV_TYPE=O;default_values=INDICATOR= INWD_D_NETLA_FALL_ALL",
+          "text": "presentation_title=DIP Data by Country/Group; presentation_description=This table presents Direct Investment Position (DIP) data, focusing on various countries and country. Groups.",
+          "texts": {
+            "en": "presentation_title=DIP Data by Country/Group; presentation_description=This table presents Direct Investment Position (DIP) data, focusing on various countries and country. Groups."
+          }
+        },
+        {
+          "id": "@IMF",
+          "title": "H_DIP_INDICATOR",
+          "type": "DATAFLOW_PRESENTATION",
+          "value": "hierarchy=IMF.STA:H_DIP_INDICATOR(1.1.0);default_values=DV_TYPE=0;default_values=COUNTRY=G001;default_values=COUNTERPART_COUNTRY=G001",
+          "text": "presentation_title=DIP Data by Indicator; presentation_description=Hierarchy This table presents a comprehensive list of Inward and Outward indicators.",
+          "texts": {
+            "en": "presentation_title=DIP Data by Indicator; presentation_description=Hierarchy This table presents a comprehensive list of Inward and Outward indicators."
+          }
+        },
+        {
+          "id": "@SDMX",
+          "title": "",
+          "type": "HIER_CONTEXT",
+          "text": "IMF.STA:H_DIP_COUNTRY",
+          "texts": {
+            "en": "IMF.STA:H_DIP_COUNTRY"
+          }
+        },
+        {
+          "id": "@SDMX",
+          "title": "",
+          "type": "HIER_CONTEXT",
+          "text": "IMF.STA:H_DIP_INDICATOR",
+          "texts": {
+            "en": "IMF.STA:H_DIP_INDICATOR"
+          }
+        },
+        {
+          "id": "dataEngineSettings",
+          "value": "{\"historySettingType\":\"FULL_HISTORY\"}"
+        },
+        {
+          "id": "origin",
+          "value": "INTEGRATION"
+        },
+        {
+          "id": "DataEngine",
+          "title": "timeseries_v2"
+        },
+        {
+          "id": "isFinal"
+        },
+        {
+          "id": "lastUpdatedAt",
+          "value": "2025-12-10T16:34:28.241443Z"
+        }
+      ],
+      "id": "DIP",
+      "name": "Direct Investment Positions by Counterpart Economy (formerly CDIS)",
+      "names": {
+        "en": "Direct Investment Positions by Counterpart Economy (formerly CDIS)"
+      },
+      "description": "The Direct Investment Positions by Counterpart Economy dataset is based on information collected through an IMF-led global initiative on direct investment positions statistics (the Coordinated Direct Investment Survey, or CDIS). The purpose of this initiative is to enhance the quality and availability of direct investment position statistics by immediate counterpart economy and to support the objective of developing from-whom-to-whom cross-border data on direct investment positions.   The DIP dataset includes (i) inward foreign direct investment positions by instrument (equity or debt) and by economy of immediate investor and (ii) outward direct investment positions by instrument (equity or debt) and by economy of immediate investment. In most instances the database contains separate data on net equity and net debt positions, as well as separate data on financial companies and fellow enterprises.   The DIP dataset also includes mirror data which show values for the corresponding indicators as derived from data reported by the counterpart economies (referred to as data derived using counterparty information). These data can offer insights into inward and outward positions for economies that do not participate in the CDIS and/or do not collect direct investment positions by country or in total. For economies that do participate, these data can be used to cross-check and verify estimates and may help identify data gaps or errors at the counterpart economy level.",
+      "descriptions": {
+        "en": "The Direct Investment Positions by Counterpart Economy dataset is based on information collected through an IMF-led global initiative on direct investment positions statistics (the Coordinated Direct Investment Survey, or CDIS). The purpose of this initiative is to enhance the quality and availability of direct investment position statistics by immediate counterpart economy and to support the objective of developing from-whom-to-whom cross-border data on direct investment positions.   The DIP dataset includes (i) inward foreign direct investment positions by instrument (equity or debt) and by economy of immediate investor and (ii) outward direct investment positions by instrument (equity or debt) and by economy of immediate investment. In most instances the database contains separate data on net equity and net debt positions, as well as separate data on financial companies and fellow enterprises.   The DIP dataset also includes mirror data which show values for the corresponding indicators as derived from data reported by the counterpart economies (referred to as data derived using counterparty information). These data can offer insights into inward and outward positions for economies that do not participate in the CDIS and/or do not collect direct investment positions by country or in total. For economies that do participate, these data can be used to cross-check and verify estimates and may help identify data gaps or errors at the counterpart economy level."
+      },
+      "version": "12.0.1",
+      "agencyID": "IMF.STA",
+      "structure": "urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=IMF.STA:DSD_DIP(13.0+.0)"
+    }
+  ]
+}

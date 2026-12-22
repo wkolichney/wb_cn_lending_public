@@ -1,0 +1,611 @@
+{
+  "dataset_id": "b50b2b00-bec7-eb11-bacc-000d3a5a1c19",
+  "name": "World Bank Projects & Operations",
+  "dataset_unique_id": "0037800",
+  "archive_nid": "94644",
+  "status": "PUBLISHED",
+  "created_on": "2017-01-31T10:58:40",
+  "created_by": "# SRV-DDH2-PRD",
+  "created_email": "srv_ddh2_prd@worldbankgroup.org",
+  "modified_on": "2025-04-11T13:14:44Z",
+  "modified_by": "# SRV-DDH2-PRD",
+  "version_number": "5",
+  "last_updated_date": "2021-02-03T00:00:00",
+  "app_url": null,
+  "app_legacy_url": "https://datacatalog.worldbank.org/dataset/world-bank-projects-operations",
+  "priority_tags": null,
+  "high_priority_tags": null,
+  "identification": {
+    "id": "b60b2b00-bec7-eb11-bacc-000d3a5a1c19",
+    "title": "World Bank Projects & Operations",
+    "urltitle": "world_bank_projects__operations",
+    "subtitle": null,
+    "description": "<p>World Bank Projects &amp; Operations provides access to basic information on all of the World Bank's lending projects from 1947 to the present. The dataset includes basic information such as the project title, task manager, country, project id, sector, themes, commitment amount, product line, and financing. It also provides links to publicly disclosed online documents.</p>\n<p>For older projects, there is a link to the Archives catalog, which contains records of older documents. Where available, there are also links to contract awards since July 2000.</p>\n<p><strong>Special Notes:</strong>  Each project contained in Projects &amp; Operations has a Project Profile page which links to additional information relating to that project. Such related information includes Contract Awards and Loans/Credits/Grants. The datasets are all connected via the project id which is the common key across all the operational data.</p>\n<p><strong>Related Links:</strong></p>\n<ul>\n<li><a href=\"http://projects.worldbank.org/advancedsearch\">Projects &amp; Operations Advanced Search</a></li>\n<li><a href=\"http://documents.worldbank.org\">Project Documents</a></li>\n<li><a href=\"/dataset/world-bank-procurement-notices\">Procurement Notices</a></li>\n<li><a href=\"/dataset/world-bank-contract-awards\">Contract Awards</a></li>\n</ul>\n",
+    "acronym": null,
+    "topics": [
+      {
+        "id": "b70b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "name": "Agriculture and Food Security"
+      },
+      {
+        "id": "b80b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "name": "Climate Change"
+      },
+      {
+        "id": "b90b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "name": "Education"
+      },
+      {
+        "id": "ba0b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "name": "Energy and Extractives"
+      },
+      {
+        "id": "bb0b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "name": "Environment and Natural Resources"
+      },
+      {
+        "id": "bc0b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "name": "Financial Sector Development"
+      }
+    ],
+    "practice": null,
+    "work_unit": {
+      "code": "0000010585",
+      "name": "Ops&Country Engagement Solutions"
+    },
+    "working_unit_vpu": null,
+    "wb_project_reference": null,
+    "grant_number": null,
+    "parent_dataset": null,
+    "collection_id": null,
+    "collection_code": null,
+    "translated_title": null,
+    "point_of_contact": [],
+    "dates": [
+      {
+        "id": "c10b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "date": "9/2/2010 12:00:00 AM",
+        "type": "RELEASE_DATE"
+      },
+      {
+        "id": "c20b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "date": "2/3/2021 12:00:00 AM",
+        "type": "LAST_UPDATED_DATE"
+      },
+      {
+        "id": "c30b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "date": "1/31/2017 10:58:40 AM",
+        "type": "CREATED_DATE"
+      }
+    ],
+    "language_supported": [
+      {
+        "id": "c40b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "code": "EN",
+        "name": "English",
+        "language_id": "fb3550b0-f4af-ea11-a812-000d3a32896d"
+      }
+    ],
+    "citation": "Projects & Operations, The World Bank",
+    "custom_schema_url": null,
+    "doi_url": null
+  },
+  "keywords": null,
+  "constraints": {
+    "id": "c50b2b00-bec7-eb11-bacc-000d3a5a1c19",
+    "legal": {
+      "access_constraints": "150000000",
+      "use_constraints": null,
+      "other_constraints": null,
+      "disclaimer": null,
+      "copyright": null
+    },
+    "security": {
+      "classification": "Public",
+      "is_restricted": false,
+      "exception": null,
+      "user_note": "Title display is wrong."
+    },
+    "license": {
+      "license_id": "Creative Commons Attribution 4.0",
+      "custom_license_information": null,
+      "license_reference": null
+    }
+  },
+  "data_quality": {
+    "id": "c60b2b00-bec7-eb11-bacc-000d3a5a1c19",
+    "data_notes": "Data are organized around the concept of project with the project id being the key linking the project to related operational datasets such as contract awards, loans/credits/grants, trust funds, etc."
+  },
+  "geographical_extent": {
+    "id": "c70b2b00-bec7-eb11-bacc-000d3a5a1c19",
+    "description": null,
+    "coverage": [
+      {
+        "id": "cb0b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "code": "5M",
+        "name": "Middle East and North Africa"
+      },
+      {
+        "id": "c80b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "code": "1W",
+        "name": "World"
+      },
+      {
+        "id": "c90b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "code": "4E",
+        "name": "East Asia and Pacific"
+      },
+      {
+        "id": "cc0b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "code": "8S",
+        "name": "South Asia"
+      },
+      {
+        "id": "ca0b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "code": "7E",
+        "name": "Europe and Central Asia"
+      }
+    ],
+    "geo_json": null,
+    "bounding_box": {
+      "west_longitude": null,
+      "east_longitude": null,
+      "north_latitude": null,
+      "south_latitude": null
+    },
+    "vertical_extent": {
+      "min_value": null,
+      "max_value": null,
+      "vertical_CRS": null,
+      "vertical_CRS_id": null
+    }
+  },
+  "temporal_extent": {
+    "id": "cd0b2b00-bec7-eb11-bacc-000d3a5a1c19",
+    "end_date": "2/9/2017 10:00:00 AM",
+    "start_date": "1/1/1947 10:00:00 AM",
+    "description": null,
+    "duration": "1947 - 2017",
+    "coverage": [
+      "1947 - 2017"
+    ]
+  },
+  "temporal_resolution": {
+    "periodicity": "Day"
+  },
+  "spatial_resolution": {
+    "id": "ce0b2b00-bec7-eb11-bacc-000d3a5a1c19",
+    "granularity": null,
+    "granularity_list": [
+      "Project"
+    ],
+    "pixel_resolution": null
+  },
+  "reference_system": {
+    "id": "cf0b2b00-bec7-eb11-bacc-000d3a5a1c19",
+    "reference_id": null,
+    "version": "5",
+    "map_projection": null
+  },
+  "lineage": {
+    "id": "d00b2b00-bec7-eb11-bacc-000d3a5a1c19",
+    "source_type": "World Bank Group",
+    "source_type_list": [
+      {
+        "id": "58cee3fe-3c05-ec11-94ee-0022480a4a76",
+        "name": "World Bank Group"
+      }
+    ],
+    "source": "Projects & Operations, The World Bank",
+    "source_reference": null,
+    "statistical_concept_and_methodology": null,
+    "base_period": null,
+    "aggregation_method": null,
+    "description": null,
+    "related_links_and_publications": [
+      "<div class='color-default mb-1'><span><ul class='simple-list ng-star-inserted'><li class='m-tag'><a href=http://projects.worldbank.org/advancedsearch>Projects & Operations Advanced Search</a></li><li class='m-tag'><a href=http://documents.worldbank.org/>Project Documents</a></li><li class='m-tag'><a href=https://datacatalog.worldbank.org/dataset/world-bank-procurement-notices>Procurement Notices</a></li><li class='m-tag'><a href=https://datacatalog.worldbank.org/dataset/world-bank-contract-awards>Contract Awards</a></li></ul></span></div><div class=\\heading mb-3\\>Special Notes</div><div class='color-default mb-1'><span>Each project contained in Projects & Operations has a Project Profile page which links to additional information\nrelating to that project. Such related information includes Contract Awards and Loans/Credits/Grants. The datasets are\nall connected via the project id which is the common key across all the operational data.</span></div>"
+    ],
+    "publication_place": null,
+    "funding_name_abbreviation_role": null,
+    "study_type": null,
+    "deviations_from_sample_design": null,
+    "other_acknowledgements": null,
+    "harvest_system": "Others",
+    "harvest_system_reference": null
+  },
+  "maintenance_information": {
+    "id": "d10b2b00-bec7-eb11-bacc-000d3a5a1c19",
+    "update_frequency": "Day",
+    "update_schedule": "Daily",
+    "maintenance_note": null,
+    "embargo_date": null,
+    "embargo_comments": null,
+    "version_description": null,
+    "version_production_date": "4/11/2025 1:14:44 PM",
+    "version_producer": "# SRV-DDH2-PRD",
+    "version_notes": null,
+    "version_history": [
+      {
+        "version": "1",
+        "version_label": "PUBLISHED",
+        "version_id": "@2021-10-21T10:54:39.5548588Z",
+        "uuid": "0553c901-0ec8-eb11-bacc-000d3a5a1a58",
+        "version_date": null
+      },
+      {
+        "version": "2",
+        "version_label": "changed csv to xls",
+        "version_id": "@2022-11-10T14:06:45.1123608Z",
+        "uuid": "d6f34fbf-0061-ed11-9562-000d3a32e735",
+        "version_date": null
+      },
+      {
+        "version": "3",
+        "version_label": "doi update",
+        "version_id": "@2022-11-21T21:15:20.7892147Z",
+        "uuid": "688dfeba-4565-ed11-9562-000d3a32e0cf",
+        "version_date": null
+      },
+      {
+        "version": "4",
+        "version_label": "changed resource links",
+        "version_id": "@2024-06-26T19:53:19.7189090Z",
+        "uuid": "fcf478a0-f533-ef11-8409-000d3a32681c",
+        "version_date": null
+      },
+      {
+        "version": "5",
+        "version_label": "updated TTL and collaborators",
+        "version_id": null,
+        "uuid": "5f2bd1d9-d616-f011-9989-00224804efb1",
+        "version_date": null
+      }
+    ]
+  },
+  "subscription": {
+    "id": "d20b2b00-bec7-eb11-bacc-000d3a5a1c19",
+    "subscription_date_from": null,
+    "subscription_date_to": null
+  },
+  "resources": [
+    {
+      "resource_id": "7b66a000-bec7-eb11-bacc-000d3a5a1a58",
+      "name": "World Bank Projects Portal",
+      "resource_unique_id": "DR0045727",
+      "archive_nid": "94969",
+      "last_updated": "2/3/2021 12:00:00 AM",
+      "last_updated_date": "2021-02-03T00:00:00",
+      "first_published_date": null,
+      "download_count": null,
+      "dataset_id": "b50b2b00-bec7-eb11-bacc-000d3a5a1c19",
+      "dataset": {
+        "id": "b50b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "name": "World Bank Projects & Operations",
+        "unique_id": "0037800"
+      },
+      "identification": {
+        "id": "7d66a000-bec7-eb11-bacc-000d3a5a1a58",
+        "title": "World Bank Projects Portal",
+        "type": "Query Tool",
+        "description": "World Bank Projects & Operations",
+        "status": "Active",
+        "work_unit": null,
+        "citation": null,
+        "keywords": null,
+        "language_supported": null,
+        "sort_order": null
+      },
+      "constraints": {
+        "id": "7e66a000-bec7-eb11-bacc-000d3a5a1a58",
+        "legal": {
+          "access_constraints": null,
+          "use_constraints": null,
+          "other_constraints": null,
+          "disclaimer": null,
+          "copyright": null
+        },
+        "security": {
+          "classification": "Public",
+          "exception": null,
+          "user_note": null
+        },
+        "license": {
+          "license_id": null,
+          "custom_license_information": null,
+          "license_reference": null,
+          "exception": null
+        }
+      },
+      "distribution": {
+        "id": "7f66a000-bec7-eb11-bacc-000d3a5a1a58",
+        "format": null,
+        "url": null,
+        "ext_url": null,
+        "website_url": "https://projects.worldbank.org",
+        "distribution_description": null,
+        "distribution_format": null,
+        "distribution_size": null,
+        "is_directory": null,
+        "is_large_dataset": null,
+        "file_name": null,
+        "preview_api_url": null
+      },
+      "geographical_extent": {
+        "id": "8066a000-bec7-eb11-bacc-000d3a5a1a58",
+        "description": null,
+        "coverage": null,
+        "geo_json": null,
+        "bounding_box": {
+          "west_longitude": null,
+          "east_longitude": null,
+          "north_latitude": null,
+          "south_latitude": null
+        }
+      },
+      "lineage": {
+        "id": "8166a000-bec7-eb11-bacc-000d3a5a1a58",
+        "harvest_system": null,
+        "harvest_system_reference": "https://projects.worldbank.org"
+      },
+      "maintenance_information": {
+        "id": "8266a000-bec7-eb11-bacc-000d3a5a1a58",
+        "update_frequency": null,
+        "maintenance_note": null,
+        "version": null,
+        "version_date": null,
+        "version_notes": null,
+        "version_description": null,
+        "version_producer": "Kamwoo Lee"
+      },
+      "reference_system": {
+        "id": "8366a000-bec7-eb11-bacc-000d3a5a1a58",
+        "reference_id": null,
+        "version": null,
+        "map_projection": null
+      },
+      "spatial_resolution": {
+        "id": "8466a000-bec7-eb11-bacc-000d3a5a1a58",
+        "granularity": null,
+        "pixel_resolution": null
+      },
+      "temporal_extent": {
+        "id": "8566a000-bec7-eb11-bacc-000d3a5a1a58",
+        "end_date": null,
+        "start_date": null,
+        "description": null,
+        "duration": null,
+        "coverage": null
+      },
+      "temporal_resolution": {
+        "periodicity": null
+      }
+    },
+    {
+      "resource_id": "8866a000-bec7-eb11-bacc-000d3a5a1a58",
+      "name": "Projects API",
+      "resource_unique_id": "DR0045729",
+      "archive_nid": "94972",
+      "last_updated": "6/26/2024 12:00:00 AM",
+      "last_updated_date": "2024-06-26T00:00:00",
+      "first_published_date": null,
+      "download_count": null,
+      "dataset_id": "b50b2b00-bec7-eb11-bacc-000d3a5a1c19",
+      "dataset": {
+        "id": "b50b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "name": "World Bank Projects & Operations",
+        "unique_id": "0037800"
+      },
+      "identification": {
+        "id": "8a66a000-bec7-eb11-bacc-000d3a5a1a58",
+        "title": "Projects API",
+        "type": "API Documentation",
+        "description": "World Bank Projects & Operations",
+        "status": "Active",
+        "work_unit": null,
+        "citation": null,
+        "keywords": null,
+        "language_supported": null,
+        "sort_order": null
+      },
+      "constraints": {
+        "id": "8b66a000-bec7-eb11-bacc-000d3a5a1a58",
+        "legal": {
+          "access_constraints": null,
+          "use_constraints": null,
+          "other_constraints": null,
+          "disclaimer": null,
+          "copyright": null
+        },
+        "security": {
+          "classification": "Public",
+          "exception": null,
+          "user_note": null
+        },
+        "license": {
+          "license_id": null,
+          "custom_license_information": null,
+          "license_reference": null,
+          "exception": null
+        }
+      },
+      "distribution": {
+        "id": "8c66a000-bec7-eb11-bacc-000d3a5a1a58",
+        "format": null,
+        "url": null,
+        "ext_url": null,
+        "website_url": "https://search.worldbank.org/api/v3/projects",
+        "distribution_description": null,
+        "distribution_format": null,
+        "distribution_size": null,
+        "is_directory": null,
+        "is_large_dataset": null,
+        "file_name": null,
+        "preview_api_url": null
+      },
+      "geographical_extent": {
+        "id": "8d66a000-bec7-eb11-bacc-000d3a5a1a58",
+        "description": null,
+        "coverage": null,
+        "geo_json": null,
+        "bounding_box": {
+          "west_longitude": null,
+          "east_longitude": null,
+          "north_latitude": null,
+          "south_latitude": null
+        }
+      },
+      "lineage": {
+        "id": "8e66a000-bec7-eb11-bacc-000d3a5a1a58",
+        "harvest_system": null,
+        "harvest_system_reference": "https://search.worldbank.org/api/v2/projects"
+      },
+      "maintenance_information": {
+        "id": "8f66a000-bec7-eb11-bacc-000d3a5a1a58",
+        "update_frequency": null,
+        "maintenance_note": null,
+        "version": null,
+        "version_date": null,
+        "version_notes": null,
+        "version_description": null,
+        "version_producer": "Kamwoo Lee"
+      },
+      "reference_system": {
+        "id": "9066a000-bec7-eb11-bacc-000d3a5a1a58",
+        "reference_id": null,
+        "version": null,
+        "map_projection": null
+      },
+      "spatial_resolution": {
+        "id": "9166a000-bec7-eb11-bacc-000d3a5a1a58",
+        "granularity": null,
+        "pixel_resolution": null
+      },
+      "temporal_extent": {
+        "id": "9266a000-bec7-eb11-bacc-000d3a5a1a58",
+        "end_date": null,
+        "start_date": null,
+        "description": null,
+        "duration": null,
+        "coverage": null
+      },
+      "temporal_resolution": {
+        "periodicity": null
+      }
+    },
+    {
+      "resource_id": "d90b2b00-bec7-eb11-bacc-000d3a5a1c19",
+      "name": "Excel data",
+      "resource_unique_id": "DR0045728",
+      "archive_nid": "94971",
+      "last_updated": "6/26/2024 12:00:00 AM",
+      "last_updated_date": "2024-06-26T00:00:00",
+      "first_published_date": null,
+      "download_count": null,
+      "dataset_id": "b50b2b00-bec7-eb11-bacc-000d3a5a1c19",
+      "dataset": {
+        "id": "b50b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "name": "World Bank Projects & Operations",
+        "unique_id": "0037800"
+      },
+      "identification": {
+        "id": "db0b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "title": "Excel data",
+        "type": "Download",
+        "description": "World Bank Projects & Operations",
+        "status": "Active",
+        "work_unit": null,
+        "citation": null,
+        "keywords": null,
+        "language_supported": null,
+        "sort_order": null
+      },
+      "constraints": {
+        "id": "dc0b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "legal": {
+          "access_constraints": null,
+          "use_constraints": null,
+          "other_constraints": null,
+          "disclaimer": null,
+          "copyright": null
+        },
+        "security": {
+          "classification": "Public",
+          "exception": null,
+          "user_note": null
+        },
+        "license": {
+          "license_id": null,
+          "custom_license_information": null,
+          "license_reference": null,
+          "exception": null
+        }
+      },
+      "distribution": {
+        "id": "dd0b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "format": null,
+        "url": null,
+        "ext_url": null,
+        "website_url": "https://search.worldbank.org/api/v3/projects/all.xlsx",
+        "distribution_description": null,
+        "distribution_format": null,
+        "distribution_size": null,
+        "is_directory": null,
+        "is_large_dataset": null,
+        "file_name": null,
+        "preview_api_url": null
+      },
+      "geographical_extent": {
+        "id": "de0b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "description": null,
+        "coverage": null,
+        "geo_json": null,
+        "bounding_box": {
+          "west_longitude": null,
+          "east_longitude": null,
+          "north_latitude": null,
+          "south_latitude": null
+        }
+      },
+      "lineage": {
+        "id": "df0b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "harvest_system": null,
+        "harvest_system_reference": "https://search.worldbank.org/api/projects/all.csv"
+      },
+      "maintenance_information": {
+        "id": "e00b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "update_frequency": null,
+        "maintenance_note": null,
+        "version": null,
+        "version_date": null,
+        "version_notes": null,
+        "version_description": null,
+        "version_producer": "Kamwoo Lee"
+      },
+      "reference_system": {
+        "id": "e10b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "reference_id": null,
+        "version": null,
+        "map_projection": null
+      },
+      "spatial_resolution": {
+        "id": "e20b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "granularity": null,
+        "pixel_resolution": null
+      },
+      "temporal_extent": {
+        "id": "e30b2b00-bec7-eb11-bacc-000d3a5a1c19",
+        "end_date": null,
+        "start_date": null,
+        "description": null,
+        "duration": null,
+        "coverage": null
+      },
+      "temporal_resolution": {
+        "periodicity": null
+      }
+    }
+  ],
+  "indicators": [],
+  "citation": [],
+  "database_id": null
+}

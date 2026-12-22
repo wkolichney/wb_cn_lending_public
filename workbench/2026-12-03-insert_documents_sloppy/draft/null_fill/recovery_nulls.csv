@@ -1,0 +1,6 @@
+variable,null_before,null_after,recovered,rows_checked
+polity2 -> v2x_polyarchy,328,158,170,3816
+Ross-Mahdavi oil -> WDI oil rent,680,38,642,3816
+Ross-Mahdavi gas -> WDI gas rent,820,66,754,3816
+DSA (regression5 -> dsa_credit + carry-forward),2801,2801,0,3816
+S&P (regression5 -> dsa_credit + carry-forward),3447,1820,1627,3816
